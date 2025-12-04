@@ -1,0 +1,74 @@
+*{
+    color: black;
+}
+
+.main{
+    height: 100vh;
+    width: 100%;
+    background-color: rgb(255, 166, 0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.body{
+    height: 90vh;
+    width: 30%;
+    background-color: aliceblue;
+    border: 2px solid aliceblue; 
+}
+.input{
+    height: 30vh;
+    width: 100%;
+    font-size: 30px;
+    
+}
+.first{
+    height: 10vh;
+    width: 100%;
+    justify-content: space-around;
+    border-radius: 50%;
+    display: flex;
+}
+.second{
+    height: 10vh;
+    width: 100%;
+    justify-content: space-around;
+    border-radius: 50%;
+    display: flex;
+}
+.third{
+    height: 10vh;
+    width: 100%;
+    justify-content: space-around;
+    border-radius: 50%;
+    display: flex;
+}
+.fourth{
+    height: 10vh;
+    width: 100%;
+    justify-content: space-around;
+    border-radius: 50%;
+    display: flex;
+}
+button{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    column-gap: 5px;
+    
+}
+.btn{
+    gap: 10px;
+}
+.zero{
+    height:100px;
+    width: 200px;
+    border-radius: 25%;
+
+}
+.abc{
+    height: 30vh;
+    width: 100%;
+    font-size: 40px;
+   
+}
